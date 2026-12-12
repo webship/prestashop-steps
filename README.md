@@ -429,6 +429,10 @@ Not covered: the Classic theme and themes built on it (the back-office steps do 
 were only run on Hummingbird), other languages of the back office (the menu, the buttons and the messages are matched by their English
 text), multistore, the one-page checkout, online payment modules, returns and credit slips, the import, the web service.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
