@@ -2,6 +2,10 @@
 
 # @webship-js/prestashop-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/prestashop-steps) · [GitHub](https://github.com/webship/prestashop-steps) · [Issues](https://github.com/webship/prestashop-steps/issues) · [Releases](https://github.com/webship/prestashop-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/prestashop-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for testing PrestaShop shops with [webship-js](https://github.com/webship/webship-js)
 (Playwright and Cucumber): the back office and the shop, in plain sentences.
 
@@ -177,6 +181,21 @@ registries. The accounts are created once when the test shop is built
 ([`.github/scripts/provision-accounts.php`](.github/scripts/provision-accounts.php) creates the employee and the customers
 without the browser); no step creates or deletes an employee. Never point the suite at a shop with real customers: it
 places orders.
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-prestashop`](https://webship.co/docs/webship-workspace/1.0.x/plugins/prestashop) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-prestashop#install).
+
+## Users and roles
+
+The accounts this suite signs in as, each with a real role of PrestaShop (the build makes them with its own tools).
+
+| User | Role in PrestaShop | What they can do |
+| --- | --- | --- |
+| `admin` | SuperAdmin | Everything |
+| `salesman` | Salesman | Orders and customers |
+| `customer` | Customer | Storefront account |
+| `shopper` | Customer | Second customer |
+
+Roles as PrestaShop documents them: https://docs.prestashop-project.org/v.8-documentation/user-guide/configuring-shop/advanced-parameters/team/profiles
 
 ## Test users
 
